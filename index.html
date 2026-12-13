@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leaderboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>🏆 Leaderboard</h1>
+    <p class="sub">Points this season. Tap "+10 pts" to play.</p>
+    <div class="toolbar" id="tabs">
+      <button class="on" data-t="week">This week</button>
+      <button data-t="month">This month</button>
+      <button data-t="all">All time</button>
+    </div>
+    <div class="podium" id="podium"></div>
+    <div class="list" id="list"></div>
+    <button class="btn" id="play">+10 pts for you</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
